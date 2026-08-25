@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Version>10.0.0</Version>
+    <PackageId>LoomKit.Requests.Crud</PackageId>
+    <Authors>Andrea Furlan</Authors>
+    <Description>Generic CRUD base-handler classes for LoomKit.Requests: Create/GetById/List/UpdateById/DeleteById/Import/UpdateRelatedById request-handler triads with SQL-level field projection, a repository/unit-of-work contract, and auditing hooks.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/andreafoorlan/LoomKit.Requests.Crud</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/andreafoorlan/LoomKit.Requests.Crud</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>cqrs;crud;requests;mediator;projection;dotnet</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 Andrea Furlan</Copyright>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LoomKit.Requests.Abstractions" Version="10.0.1" />
+    <PackageReference Include="LoomKit.Esits" Version="10.0.0" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

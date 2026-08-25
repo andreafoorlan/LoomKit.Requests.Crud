@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LoomKit.Requests.Crud.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LoomKit.Requests.Crud.Tests/LoomKit.Requests.Crud.Tests.csproj" />
+  </Folder>
+</Solution>
