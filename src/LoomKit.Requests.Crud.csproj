@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <Version>10.0.1</Version>
+    <Version>10.0.2</Version>
     <PackageId>LoomKit.Requests.Crud</PackageId>
     <Authors>Andrea Furlan</Authors>
     <Description>Generic CRUD base-handler classes for LoomKit.Requests: Create/GetById/List/UpdateById/DeleteById/Import/UpdateRelatedById request-handler triads with SQL-level field projection, a repository/unit-of-work contract, and auditing hooks.</Description>
@@ -26,7 +26,7 @@
 
   <ItemGroup>
     <PackageReference Include="LoomKit.Requests.Abstractions" Version="10.0.1" />
-    <PackageReference Include="LoomKit.Esits" Version="10.0.1" />
+    <PackageReference Include="LoomKit.Esits" Version="10.0.2" />
     <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
   </ItemGroup>
 
